@@ -1,0 +1,94 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa 0%, #1abc9c 100%);
+    color: #173f35;
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #6dd5ed 0%, #11998e 100%);
+    color: #fff;
+    padding: 30px 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+.profile-photo img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(17,153,142,0.25);
+    border: 4px solid #e0f7fa;
+    background: #fff;
+}
+.header-info {
+    margin-left: 32px;
+}
+.header-info h1 {
+    font-size: 2.2em;
+    margin: 0;
+}
+.header-info h2 {
+    font-size: 1.3em;
+    margin: 6px 0 14px 0;
+    font-weight: 400;
+}
+.contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.contact li {
+    margin-bottom: 4px;
+    font-size: 1em;
+}
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(17,153,142,0.10);
+    padding: 32px;
+}
+section {
+    margin-bottom: 32px;
+}
+section h3 {
+    border-bottom: 2px solid #1abc9c;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+    color: #1abc9c;
+}
+.skills ul, .education ul {
+    list-style: square inside;
+    margin: 0;
+    padding-left: 0;
+}
+.skills li, .education li {
+    margin-bottom: 7px;
+}
+.work-experience .job {
+    margin-bottom: 20px;
+}
+.work-experience h4 {
+    margin: 0 0 4px 0;
+    font-size: 1.1em;
+    color: #173f35;
+}
+footer {
+    text-align: center;
+    padding: 18px 0;
+    background: linear-gradient(90deg, #6dd5ed 0%, #11998e 100%);
+    color: #fff;
+    margin-top: 40px;
+    border-radius: 0 0 10px 10px;
+}
+a {
+    color: #173f35;
+    text-decoration: underline;
+    font-weight: bold;
+}
+a:hover {
+    color: #11998e;
+}
